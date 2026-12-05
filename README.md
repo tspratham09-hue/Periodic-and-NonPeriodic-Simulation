@@ -20,4 +20,4 @@ This project investigates **why periodic and non-periodic continuous-time signal
 | `style.css` | Stylesheet supporting both Dark Lab Mode and Classroom Projector Light Mode |
 | `signals_math.js` | Mathematical engine for CTFS, CTFT, MSE, Parseval's power capture, and `.CSV` export |
 | `app_3d.js` | Three.js 3D volumetric tube/cylinder renderer, harmonic inspector, and 2D scope |
-| `pbl_3d_python_generator.py` | Companion Python (`numpy` + `matplotlib`) 3D visualization script for VS Code |
+| `pbl_3d_python_generator.py` | Companion Python (`numpy` + `matplotlib`) 3D visualization script for VS Code |         
